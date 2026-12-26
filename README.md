@@ -1,9 +1,9 @@
 <div align="center">
   <h1>Hi there, I'm Gian👋</h1>
-  <p><em>CS Student &nbsp;·&nbsp; Tech Enthusiast &nbsp;·&nbsp; Creative Problem Solver </em></p>
+  <p><em>Computer Science Student &nbsp;·&nbsp; Tech Enthusiast &nbsp; </em></p>
   <br>
   <a href="https://github.com/gianeuz">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=800&color=2196F3&center=true&vCenter=true&width=500&lines=Aspiring+Software+Developer;Junior+CS+Student." alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=800&color=2196F3&center=true&vCenter=true&width=500&lines=Junior+CS+Student." alt="Typing SVG"/>
   </a>
 </div>
 
